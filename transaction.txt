@@ -1,0 +1,7 @@
+12/11/2025;food;expenses;200
+15/11/2025;car;expenses;150
+19/11/2025;Utilities;expenses;2000
+23/11/2025;food;expenses;150
+01/12/2025;salary;incomes;18000
+13/12/2025;Utilities;expenses;550
+15/12/2025;car;expenses;700

@@ -1,0 +1,33 @@
+==== Expense Report for 11/2025 ====
+
+Date         | Type     | Category   |     Amount
+-----------------------------------------------------
+12/11/2025   | expenses | food       |     200,00
+15/11/2025   | expenses | car        |     150,00
+19/11/2025   | expenses | Utilities  |    2000,00
+23/11/2025   | expenses | food       |     150,00
+
+--- Incomes ---
+Total INCOME: 0,00
+
+--- Expenses ---
+12/11/2025   | expenses | food       |     200,00
+15/11/2025   | expenses | car        |     150,00
+19/11/2025   | expenses | Utilities  |    2000,00
+23/11/2025   | expenses | food       |     150,00
+Total EXPENSES: 2500,00
+
+--- Food Expenses ---
+12/11/2025   | expenses | food       |     200,00
+23/11/2025   | expenses | food       |     150,00
+Total FOOD: 350,00
+
+--- Car Expenses ---
+15/11/2025   | expenses | car        |     150,00
+Total CAR: 150,00
+
+--- Utilities Expenses ---
+19/11/2025   | expenses | Utilities  |    2000,00
+Total UTILITIES: 2000,00
+
+Net Saving: -2500,00

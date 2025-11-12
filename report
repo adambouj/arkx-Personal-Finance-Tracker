@@ -1,0 +1,29 @@
+==== Expense Report for 12/2025 ====
+
+Date         | Type     | Category   |     Amount
+-----------------------------------------------------
+01/12/2025   | incomes  | salary     |   18000,00
+13/12/2025   | expenses | Utilities  |     550,00
+15/12/2025   | expenses | car        |     700,00
+
+--- Incomes ---
+01/12/2025   | incomes  | salary     |   18000,00
+Total INCOME: 18000,00
+
+--- Expenses ---
+13/12/2025   | expenses | Utilities  |     550,00
+15/12/2025   | expenses | car        |     700,00
+Total EXPENSES: 1250,00
+
+--- Food Expenses ---
+Total FOOD: 0,00
+
+--- Car Expenses ---
+15/12/2025   | expenses | car        |     700,00
+Total CAR: 700,00
+
+--- Utilities Expenses ---
+13/12/2025   | expenses | Utilities  |     550,00
+Total UTILITIES: 550,00
+
+Net Saving: 16750,00
